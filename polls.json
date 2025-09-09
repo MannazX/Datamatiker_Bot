@@ -1,0 +1,16 @@
+{
+    "Test Poll": {
+        "question": "Test Question",
+        "options": [
+            "Ni",
+            "Ekki"
+        ],
+        "votes": {
+            "Ni": 1,
+            "Ekki": 0
+        },
+        "voters": {
+            "519616681568370690": "Ni"
+        }
+    }
+}
