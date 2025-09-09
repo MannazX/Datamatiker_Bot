@@ -1,0 +1,12 @@
+services:
+  - type: worker
+    name: discord-bot
+    env: python
+    plan: free   # or starter/pro, depending on your choice
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "python3.13 bot.py"
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.13.6
+      - key: DISCORD_TOKEN
+        sync: false   # set securely in Render dashboard
